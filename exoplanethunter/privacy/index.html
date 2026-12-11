@@ -3,7 +3,7 @@
 <head>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <title>Privacy Policy – Exoplanets</title>
+  <title>Privacy Policy – Exoplanet Hunter</title>
   <link rel="preconnect" href="https://fonts.googleapis.com" />
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
   <link href="https://fonts.googleapis.com/css2?family=Nunito:wght@700;800;900&family=Inter:wght@400;500;600&display=swap" rel="stylesheet" />
@@ -73,62 +73,100 @@
 <body>
 
 <header>
-  <a href="../" class="header-back">← Back to Exoplanets</a>
-  <div class="header-logo">🔭 Exoplanets</div>
+  <a href="../" class="header-back">← Back to Exoplanet Hunter</a>
+  <div class="header-logo">🔭 Exoplanet Hunter</div>
   <h1>Privacy Policy</h1>
-  <p class="updated">Effective Date: February 27, 2026</p>
+  <p class="updated">Effective Date: December 11, 2026</p>
 </header>
 
 <main>
   <div class="summary-card">
     <h2>Summary</h2>
-    <p>Exoplanets does not collect personal information. Your progress is saved locally on your device. We use Firebase Analytics for anonymous usage data and Google AdMob for ads, both of which may collect anonymous device information.</p>
+    <p>Exoplanet Hunter has no ads, no accounts and no in-app purchases. It does not ask for your name, email, location or contacts. Your favourites and settings stay on your device. To keep the app working and improve it, we use Google Firebase for anonymous usage statistics and crash reports, and the app downloads planet data from the NASA Exoplanet Archive.</p>
   </div>
 
   <h2><span class="icon">📋</span> Introduction</h2>
-  <p>Welcome to Exoplanets ("we," "our," or "us"). We are committed to protecting your privacy. This Privacy Policy explains how we collect, use, and safeguard information when you use our app.</p>
+  <p>This Privacy Policy explains what information the Exoplanet Hunter Android app ("the app", "we", "our") handles, why, and the choices you have. It applies to the app only.</p>
 
   <h2><span class="icon">📥</span> Information We Collect</h2>
 
   <h3>Information You Provide</h3>
-  <p>Exoplanets does not require an account or any personal information. We do not collect names, email addresses, phone numbers, or payment information.</p>
+  <p>The app does not need an account or any personal information. We do not collect names, email addresses, phone numbers, photos, contacts, precise location or payment information.</p>
 
-  <h3>Locally Stored Data</h3>
+  <h3>Data Stored Only on Your Device</h3>
   <div class="info-card">
-    <p>Your progress and settings are stored locally on your device only — never transmitted to our servers. This data is deleted when you uninstall the app.</p>
+    <p>Your favourite planets, recent searches, notification settings, the downloaded planet catalogue, and small bits of app state (for example, when you were last asked to rate the app) are stored locally on your device. They are never sent to us, and they are deleted when you uninstall the app or clear its data.</p>
   </div>
 
-  <h3>Firebase Analytics</h3>
+  <h3>Usage Statistics (Firebase Analytics)</h3>
   <div class="info-card">
-    <p>We use <strong>Firebase Analytics</strong> to collect anonymous, aggregated usage data such as session information and feature interactions. This data contains no personally identifiable information and is used to understand how the app is used and to improve it.</p>
+    <p>We use <strong>Google Firebase Analytics</strong> to understand how the app is used, for example which screens are opened, which filters are used, words typed into the in-app search, and which planets are saved as favourites. Firebase also records basic device information (device model, Android version, app version, language) and an approximate country derived from your IP address. This data is identified by a random app-instance ID, not by your name. <strong>The app does not use the advertising ID</strong>, and ad personalisation signals are turned off.</p>
   </div>
 
-  <h3>Google AdMob</h3>
+  <h3>Crash Reports (Firebase Crashlytics)</h3>
   <div class="info-card">
-    <p>We use <strong>Google AdMob</strong> to display ads. AdMob may collect device identifiers, IP address, device type, OS version, and general location (country/region) for ad personalisation. This is governed by <a href="https://policies.google.com/privacy" target="_blank" rel="noopener" style="color:var(--accent);">Google's Privacy Policy</a>.</p>
+    <p>If the app crashes, <strong>Google Firebase Crashlytics</strong> sends a crash report so we can fix the problem. It contains technical details such as the error, the screen in use, device model, Android version, app version and a random installation ID. It does not include your favourites or other personal content.</p>
+  </div>
+
+  <h3>App Settings (Firebase Remote Config)</h3>
+  <div class="info-card">
+    <p>The app periodically checks <strong>Firebase Remote Config</strong> for settings such as how often to send space-fact notifications. This request includes a random installation ID and basic device information.</p>
+  </div>
+
+  <h3>Planet Data (NASA Exoplanet Archive)</h3>
+  <div class="info-card">
+    <p>To keep the catalogue up to date, the app downloads public data directly from the <strong>NASA Exoplanet Archive</strong> (operated by Caltech/IPAC). Like any website you contact, their servers receive your IP address. No personal information is sent. Exoplanet Hunter is not affiliated with NASA or Caltech.</p>
+  </div>
+
+  <h3>Google Play Services</h3>
+  <div class="info-card">
+    <p>The app uses Google Play to offer in-app updates and to occasionally ask you to rate the app, and Google Play services to download the fonts it displays. These features are provided by Google and covered by <a href="https://policies.google.com/privacy" target="_blank" rel="noopener" style="color:var(--accent);">Google's Privacy Policy</a>. We do not see whether or how you rate the app.</p>
+  </div>
+
+  <h3>On-Device AI Estimates</h3>
+  <div class="info-card">
+    <p>Habitability scores and planet types are calculated by a small machine-learning model that runs entirely on your device. Nothing is sent anywhere for these estimates.</p>
   </div>
 
   <h2><span class="icon">🎯</span> How We Use Information</h2>
   <ul>
-    <li><strong>Progress:</strong> Locally stored data is used to save your progress and settings</li>
-    <li><strong>App improvement:</strong> Anonymous analytics data helps us understand how the app is used</li>
-    <li><strong>Advertising:</strong> AdMob data is used to serve relevant ads and support free access to the app</li>
+    <li><strong>Providing the app:</strong> local data keeps your favourites and settings; planet data keeps the catalogue current</li>
+    <li><strong>Improving the app:</strong> usage statistics show which features are used, so we know what to improve</li>
+    <li><strong>Fixing problems:</strong> crash reports help us find and fix bugs</li>
   </ul>
+  <p>We do not sell your data, show ads, or use your data for advertising or profiling. We do not share data with anyone other than the service providers named in this policy.</p>
+
+  <h2><span class="icon">🔗</span> Third-Party Services</h2>
+  <ul>
+    <li><a href="https://firebase.google.com/support/privacy" target="_blank" rel="noopener" style="color:var(--accent);">Google Firebase</a> (Analytics, Crashlytics, Remote Config)</li>
+    <li><a href="https://policies.google.com/privacy" target="_blank" rel="noopener" style="color:var(--accent);">Google Play and Google Play services</a></li>
+    <li><a href="https://exoplanetarchive.ipac.caltech.edu/" target="_blank" rel="noopener" style="color:var(--accent);">NASA Exoplanet Archive</a> (public data source)</li>
+  </ul>
+  <p>Some space facts link to external articles (for example on Wikipedia). These open in your browser, and those websites have their own privacy policies.</p>
 
   <h2><span class="icon">🔒</span> Permissions</h2>
   <ul>
-    <li><strong>Internet access:</strong> Required for displaying ads and loading analytics</li>
-    <li><strong>Network state:</strong> Used to check connectivity for ad loading</li>
+    <li><strong>Internet and network state:</strong> to download planet data, settings and fonts, and to send statistics and crash reports</li>
+    <li><strong>Notifications:</strong> for optional space facts and new-planet alerts; you can turn these off in the app's Settings or in Android settings</li>
+    <li><strong>Run at startup, wake lock, background work:</strong> lets Android schedule the daily notifications and catalogue checks efficiently</li>
   </ul>
-  <p>We do not request access to your camera, microphone, contacts, location, or other sensitive permissions.</p>
+  <p>We do not request access to your camera, microphone, contacts, photos, location or other sensitive permissions.</p>
 
-  <h2><span class="icon">⚖️</span> Your Rights</h2>
+  <h2><span class="icon">🗂️</span> Data Retention and Security</h2>
+  <p>Data on your device stays until you delete it. Analytics and crash data are kept by Google Firebase according to its retention settings and are then deleted automatically. All data sent by the app travels over encrypted (HTTPS) connections.</p>
+
+  <h2><span class="icon">⚖️</span> Your Choices and Rights</h2>
   <ul>
-    <li><strong>Uninstall:</strong> Remove the app and all associated local data at any time</li>
+    <li><strong>Notifications:</strong> turn space facts and new-planet alerts on or off at any time in Settings</li>
+    <li><strong>Delete local data:</strong> clear the app's data in Android settings, or uninstall the app</li>
+    <li><strong>Delete analytics data:</strong> email us and we will request deletion of the data linked to your installation</li>
   </ul>
+
+  <h2><span class="icon">🧒</span> Children's Privacy</h2>
+  <p>The app is suitable for all ages and does not knowingly collect personal information from children. It has no accounts, chat, ads or purchases. If you believe a child has provided personal information, contact us and we will delete it.</p>
 
   <h2><span class="icon">🔄</span> Changes to This Policy</h2>
-  <p>We may update this Privacy Policy from time to time. Changes will be reflected by updating the "Effective Date" above.</p>
+  <p>We may update this Privacy Policy from time to time. Changes will be posted on this page and reflected in the "Effective Date" above.</p>
 
   <h2><span class="icon">✉️</span> Contact Us</h2>
   <div class="contact-card">
@@ -138,7 +176,7 @@
 </main>
 
 <footer>
-  <p>© 2026 Exoplanets · <a href="../">Home</a></p>
+  <p>© 2026 Exoplanet Hunter · <a href="../">Home</a></p>
 </footer>
 
 </body>
