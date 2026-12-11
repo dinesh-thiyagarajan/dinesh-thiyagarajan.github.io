@@ -42,6 +42,7 @@
     strong { color: var(--text); font-weight: 600; }
     a { color: var(--accent); text-decoration: none; }
     a:hover { text-decoration: underline; }
+    .note { font-size: .88rem; border-left: 2px solid var(--border); padding-left: 14px; }
     .contact-card { background: var(--card); border: 1px solid var(--border); border-radius: 14px; padding: 22px 26px; margin-top: 16px; }
   </style>
 </head>
@@ -49,13 +50,13 @@
 <header>
   <div class="header-logo">☀️ Solar Flare</div>
   <h1>Privacy Policy</h1>
-  <p class="updated">Effective date: September 9, 2026</p>
+  <p class="updated">Effective date: December 11, 2026</p>
 </header>
 
 <main>
   <div class="summary-card">
     <h2>The short version</h2>
-    <p>Solar Flare shows live solar activity from NOAA and NASA. It has no accounts and never asks for personal information like your name, email, or contacts. The app collects only <strong>anonymous usage analytics and crash reports</strong> to help improve it. That's the whole story — the details are below.</p>
+    <p>Solar Flare shows live solar activity from NOAA and NASA. It has no accounts, <strong>shows no ads</strong>, and never asks for personal information like your name, email, contacts, or location. The app collects only <strong>anonymous usage analytics and crash reports</strong> to help improve it, and does not collect your advertising ID. That's the whole story — the details are below.</p>
   </div>
 
   <h2>1. Information the app collects</h2>
@@ -63,38 +64,45 @@
   <ul>
     <li><strong>Anonymous analytics</strong> (Google Analytics for Firebase) — aggregated usage events such as which screens are opened, taps on app controls, session length, app version, device model, operating system version, and country-level region.</li>
     <li><strong>Crash reports</strong> (Firebase Crashlytics) — if the app crashes, an anonymous report with the technical state of the app and device at that moment, used solely to find and fix bugs.</li>
-    <li><strong>Advertising ID</strong> — the app declares Android's advertising-ID permission because the Firebase Analytics library includes it. Solar Flare shows no ads and does not use this identifier for advertising, profiling, or tracking you across other apps; where the identifier is available, Google Analytics for Firebase may use it to de-duplicate anonymous usage statistics. You can reset or delete it at any time in Android Settings &rarr; Privacy &rarr; Ads.</li>
+    <li><strong>App instance identifier</strong> — Firebase assigns a random identifier to each installation of the app so anonymous usage statistics and crash reports can be counted correctly. It is not linked to your name, account, or advertising ID, and it is reset when you uninstall the app or clear its storage.</li>
   </ul>
+  <p><strong>What the app does not collect:</strong> your advertising ID, your location, or any ad-related data. Solar Flare removes Android's advertising-ID and ad-attribution permissions that the Firebase library would otherwise add, and turns off Google Analytics' advertising-ID collection, ad personalization signals, ad storage, and ad user data.</p>
   <p>This data helps us understand how the app is used and keep it working. We cannot identify individual users from it.</p>
 
-  <h2>2. Analytics</h2>
+  <h2>2. No advertising</h2>
+  <p>Solar Flare contains no ads and no advertising SDKs. It does not use your data for advertising, ad measurement, or ad personalization, and it does not track you across other apps or websites.</p>
+  <p class="note">Versions released before December 2026 (1.0.12 and earlier) still declared Android's advertising-ID permission because the Firebase Analytics library added it automatically. Those versions never showed ads or used the identifier for advertising. Updating the app removes the permission.</p>
+
+  <h2>3. Analytics</h2>
   <p>We use Google Analytics for Firebase to collect the aggregated, anonymous usage statistics described above. This data is processed by <strong>Google</strong> acting as our service provider. Details on how Google processes it: <a href="https://firebase.google.com/support/privacy" target="_blank" rel="noopener">Firebase Privacy and Security</a>.</p>
 
-  <h2>3. Data sharing</h2>
+  <h2>4. Data sharing</h2>
   <p>We do not sell data and do not share it with any third parties beyond Google's processing of the anonymous analytics described above. We never see or store any of your data on servers of our own — we don't have any servers.</p>
 
-  <h2>4. Solar data sources</h2>
+  <h2>5. Solar data sources</h2>
   <p>To show live solar activity, the app fetches public scientific data over HTTPS from the <strong>NOAA Space Weather Prediction Center</strong> (services.swpc.noaa.gov) and the <strong>NASA Solar Dynamics Observatory</strong> (sdo.gsfc.nasa.gov). These are standard web requests to public U.S. government data services; the app sends them no personal information. Solar Flare is an independent app; it is not affiliated with, endorsed by, or representing NOAA, NASA, or any government entity.</p>
 
-  <h2>5. Data stored on your device</h2>
-  <p>The app caches recent solar data (flare events, X-ray flux readings) and your preferences (notification threshold, theme) locally on your device only. This local data is deleted when you uninstall the app or clear its storage.</p>
+  <h2>6. Data stored on your device</h2>
+  <p>The app caches recent solar data (flare events, X-ray flux readings, NOAA space weather scales) and your preferences (flare alert threshold, aurora alert level, theme) locally on your device only. To avoid repeat alerts, it also remembers the last flare and geomagnetic storm level it checked. None of this is sent anywhere. This local data is deleted when you uninstall the app or clear its storage.</p>
 
-  <h2>6. Permissions</h2>
+  <h2>7. Permissions</h2>
   <ul>
     <li><strong>Internet</strong> — required to fetch NOAA/NASA data and send anonymous analytics.</li>
-    <li><strong>Notifications</strong> (optional, Android 13+) — used only to alert you about solar flares if you enable alerts. You can decline or revoke this anytime in system settings.</li>
+    <li><strong>Notifications</strong> (optional, Android 13+) — used only to alert you about solar flares and geomagnetic storms (aurora alerts) at the levels you choose in Settings. You can decline or revoke this anytime in system settings.</li>
+    <li><strong>Background sync</strong> — standard system permissions (network state, wake lock, run after restart) that let the app check NOAA for new flares and storms about every 15 minutes, even after your phone restarts. They grant no access to your personal data.</li>
   </ul>
+  <p>The app does not request your location, contacts, camera, microphone, photos, or files.</p>
 
-  <h2>7. Children</h2>
+  <h2>8. Children</h2>
   <p>Solar Flare is not directed at children under 13 and does not knowingly collect personal information from anyone, including children. It contains no purchases and no user-generated content.</p>
 
-  <h2>8. Security</h2>
+  <h2>9. Security</h2>
   <p>All network traffic — solar data and analytics — is transmitted over HTTPS (encrypted in transit).</p>
 
-  <h2>9. Changes to this policy</h2>
+  <h2>10. Changes to this policy</h2>
   <p>If this policy changes, the updated version will be published at this address with a new effective date.</p>
 
-  <h2>10. Contact</h2>
+  <h2>11. Contact</h2>
   <div class="contact-card">
     <p>Questions about this policy or the app:<br /><strong>dinesh.thiyagarajann@gmail.com</strong></p>
   </div>
